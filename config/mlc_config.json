@@ -6,7 +6,7 @@
     {
       "pattern": "^/",
       "replacement": "/github/workspace/"
-    }
+    }https://github.com/Nsthjuhh/EIPs/tree/master/assetsyarn add @cookbookdev/docsbot
   ],
   "aliveStatusCodes": [
     200,
